@@ -8,6 +8,8 @@ A cat gives its human a four-star hotel review. Run `node main.ts` with Node 22.
 
 ## Why this line works
 
+> 4 stars. Tuna excellent, lap plush. One star off: the concierge stood up and took the entire suite to the bathroom.
+
 The tuna and plush lap make the hotel feel worth four stars until the concierge heads to the bathroom and takes the suite along. The cat treats a human’s ordinary trip down the hall as a service failure, and the clipped review keeps the reveal for the end.
 
 ## How it meets the judging criteria
@@ -17,3 +19,7 @@ The tuna and plush lap make the hotel feel worth four stars until the concierge 
 - **Freshness.** The complaint turns an ordinary bathroom trip into the sudden loss of a suite.
 - **Feline voice.** The cat treats the human’s lap as its assigned room and expects the human to stay put.
 - **Economy.** The food and bed each get two words, leaving the rest of the line to set up and deliver the deduction.
+
+## Verification
+
+`entry.txt` contains 115 UTF-8 characters on one line, with 0 newline characters.
