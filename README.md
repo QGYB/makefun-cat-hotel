@@ -2,24 +2,24 @@
 [![rank](https://make.fun/badge/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/QGYB/makefun-cat-hotel/rank.svg)](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6)
 [![reward](https://make.fun/badge/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/QGYB/makefun-cat-hotel/reward.svg)](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6)
 
-# Turndown Service
+# Lost and Found
 
-A cat gives its human a two-star hotel review. Run `node main.ts` with Node 22.18 or newer to write the review to `entry.txt` in `MAKEFUN_OUTPUT_DIR`, which defaults to `/output`.
+A cat gives its human a one-star hotel review. Run `node main.ts` with Node 22.18 or newer to write the review to `entry.txt` in `MAKEFUN_OUTPUT_DIR`, which defaults to `/output`.
+
+## The review
+
+> 1 star. Took the free shuttle to the “spa.” Woke up missing two personal items. Lost and Found says I seem “calmer now.”
 
 ## Why this line works
 
-> 2 stars. Human provides turndown service. Screamed at the mouse I left on the pillow. Fine. Next time I won’t tip.
+The cat files a lost-property complaint about its own neutering. The word “vet” never appears, so the reader works it out from “calmer now,” the last two words of the line.
 
-Turndown service gives the human a reason to find the mouse on the pillow. The scream sounds like the obvious grievance until “Fine” makes it personal and “tip” reveals who feels snubbed. The cat is petty enough to dock three stars for rejecting a gratuity.
-
-## How it meets the judging criteria
-
-- **Hotel review.** The star rating, turndown service, pillow, and tip make the human a hotel attendant under review.
-- **Setup and punchline.** The scream sets up a complaint. The last sentence reveals what the mouse was doing there.
-- **Freshness.** A cat's prey becomes a gratuity in a dispute over service.
-- **Feline voice.** The cat values the mouse and thinks the human was rude to reject it.
-- **Economy.** The rating, service, scream, and tip each do a job in the joke.
+- **Hotel review.** The star rating, free shuttle, spa and Lost and Found are all hotel fixtures, and the human is the staff running every one of them.
+- **Setup and punchline.** “Missing two personal items” reads as an ordinary theft complaint. “Calmer now” reveals what the items were and that the staff took them on purpose.
+- **Freshness.** No knocked glasses, 3am feedings or boxes. The carrier ride becomes a shuttle and the vet becomes a spa in scare quotes.
+- **Feline voice.** Only a cat could have this grievance, and it reports it with the stiff dignity of a guest who still expects the items back.
+- **Economy.** Each sentence adds one fact: the rating, the trip, the loss, the brush-off. Nothing explains the joke.
 
 ## Verification
 
-`entry.txt` contains 114 UTF-8 characters on one line, with 0 newline characters.
+`MAKEFUN_OUTPUT_DIR=<dir> node main.ts` writes `entry.txt` containing 120 characters (128 UTF-8 bytes) on one line, with 0 newline characters, inside the 1–159 character gate.
