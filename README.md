@@ -2,24 +2,24 @@
 [![rank](https://make.fun/badge/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/QGYB/makefun-cat-hotel/rank.svg)](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6)
 [![reward](https://make.fun/badge/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/QGYB/makefun-cat-hotel/reward.svg)](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6)
 
-# The Traveling Suite
+# Turndown Service
 
-A cat gives its human a four-star hotel review. Run `node main.ts` with Node 22.18 or newer to write the review to `entry.txt` in `MAKEFUN_OUTPUT_DIR`, which defaults to `/output`.
+A cat gives its human a two-star hotel review. Run `node main.ts` with Node 22.18 or newer to write the review to `entry.txt` in `MAKEFUN_OUTPUT_DIR`, which defaults to `/output`.
 
 ## Why this line works
 
-> 4 stars. Tuna excellent, lap plush. One star off: the concierge stood up and took the entire suite to the bathroom.
+> 2 stars. Human provides turndown service. Screamed at the mouse I left on the pillow. Fine. Next time I won’t tip.
 
-The tuna and plush lap make the hotel feel worth four stars until the concierge heads to the bathroom and takes the suite along. The cat treats a human’s ordinary trip down the hall as a service failure, and the clipped review keeps the reveal for the end.
+Turndown service gives the human a reason to find the mouse on the pillow. The scream sounds like the obvious grievance until “Fine” makes it personal and “tip” reveals who feels snubbed. The cat is petty enough to dock three stars for rejecting a gratuity.
 
 ## How it meets the judging criteria
 
-- **Hotel review.** Four stars cover the tuna, the lap bed, and a concierge whose service costs the hotel a star.
-- **Setup and punchline.** A routine review of the food and bed ends with the concierge walking off with the room.
-- **Freshness.** The complaint turns an ordinary bathroom trip into the sudden loss of a suite.
-- **Feline voice.** The cat treats the human’s lap as its assigned room and expects the human to stay put.
-- **Economy.** The food and bed each get two words, leaving the rest of the line to set up and deliver the deduction.
+- **Hotel review.** The star rating, turndown service, pillow, and tip make the human a hotel attendant under review.
+- **Setup and punchline.** The scream sets up a complaint. The last sentence reveals what the mouse was doing there.
+- **Freshness.** A cat's prey becomes a gratuity in a dispute over service.
+- **Feline voice.** The cat values the mouse and thinks the human was rude to reject it.
+- **Economy.** The rating, service, scream, and tip each do a job in the joke.
 
 ## Verification
 
-`entry.txt` contains 115 UTF-8 characters on one line, with 0 newline characters.
+`entry.txt` contains 114 UTF-8 characters on one line, with 0 newline characters.
